@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "Eos"
+version = "0.1.0"
+description = "Optics and Poisson-drift-diffusion simulation of photoluminescence in layered semiconductors"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=2.0", "scipy", "numba", "juliacall", "h5py", "pandas", "mpmath"]
+
+[project.optional-dependencies]
+examples = ["matplotlib"]
+torch = ["torch"]        # optional GPU backend of Eos.Optics.LEE
+excel = ["openpyxl"]     # optical constants in .xlsx files
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

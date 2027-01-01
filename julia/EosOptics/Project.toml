@@ -1,0 +1,36 @@
+name = "EosOptics"
+uuid = "81a1c699-f948-4629-b6ea-278ec28680be"
+version = "0.2.0"
+
+[deps]
+JSON = "682c06a0-de6a-54ab-a142-c8b1cf79cde6"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+SpecialFunctions = "276daf66-3868-5448-9aa4-cd146d93841b"
+
+[weakdeps]
+LsqFit = "2fda8390-95c7-5789-9bda-21331edee243"
+XLSX = "fdbf4ff8-1666-58a4-91e7-1b58723a45e0"
+
+[extensions]
+EosOpticsLsqFitExt = "LsqFit"
+EosOpticsXLSXExt = "XLSX"
+
+[compat]
+JSON = "0.21, 1"
+LinearAlgebra = "1"
+LsqFit = "0.15"
+Printf = "1"
+Random = "1"
+SpecialFunctions = "2"
+XLSX = "0.10"
+julia = "1.9"
+
+[extras]
+LsqFit = "2fda8390-95c7-5789-9bda-21331edee243"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+XLSX = "fdbf4ff8-1666-58a4-91e7-1b58723a45e0"
+
+[targets]
+test = ["Test", "XLSX", "LsqFit"]

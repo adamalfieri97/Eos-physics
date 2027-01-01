@@ -1,0 +1,14 @@
+{
+    "julia": "^1.9",
+    "packages": {
+        "JSON": {
+            "uuid": "682c06a0-de6a-54ab-a142-c8b1cf79cde6",
+            "version": "0.21, 1"
+        },
+        "EosOptics": {
+            "uuid": "81a1c699-f948-4629-b6ea-278ec28680be",
+            "path": "../../julia/EosOptics",
+            "dev": true
+        }
+    }
+}
