@@ -1,2 +1,4 @@
 # Eos-physics
 Public version of the Eos project, containing only the Eos physics engine (PDD and optics solvers). The full Eos software remains private as I develop it.
+
+NOTE: I am in the process of adding appropriate citations to the data sources, please use with caution if you intend to publish data. The majority of the sources are from [here](refractiveindex.info) with the convention that the file in this repo has the last name of the first author of the paper corresponding to the citation. Some files are from my own spectroscopic ellipsometry measurements. If you need citation info before I finish uploading please do not hesitate to contact me.
