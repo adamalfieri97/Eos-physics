@@ -1,0 +1,58 @@
+{
+  "schema": "eos-material/1",
+  "name": "NiO",
+  "description": "Undoped NiOx hole-transport layer (sputtered / ALD thin film). PROVISIONAL: values taken from web-search summaries of the sources below; the papers themselves were not read. Check before using for results.",
+  "layer": {
+    "nk": {
+      "n": 2.37,
+      "k": 0.0
+    },
+    "Eg": 3.6,
+    "chi": 1.8,
+    "C": -1e+16,
+    "Nc": 2.5e+20,
+    "Nv": 2.5e+20,
+    "eps_r": 11.9,
+    "mu_n": 12.0,
+    "mu_p": 2.8,
+    "vth": 10000000.0,
+    "k2": 0.0,
+    "k3_n": 0.0,
+    "k3_p": 0.0,
+    "Nt": [
+      100000000000000.0
+    ],
+    "Et": [
+      0.0
+    ],
+    "s_n": [
+      5e-14
+    ],
+    "s_p": [
+      2e-14
+    ],
+    "zt": [
+      -1.0
+    ]
+  },
+  "sources": {
+    "nk": "n = 2.37 at 2 eV, NiO film on Si: J. Vac. Sci. Technol. A 41, 063402 (2023). No n, k table was found: dispersion and the absorption near and above the gap are missing, so replace this with a measured table for UV excitation",
+    "Eg": "3.6 eV in PMC10805918 and mdpi.com/2304-6740/12/4/123; (111) NiO films 3.65-3.85 eV, arXiv 2412.03047",
+    "chi": "1.8 eV in mdpi.com/2304-6740/12/4/123. Puts the valence band at 5.4 eV; UPS gives 5.35 eV as sputtered (doi 10.1002/advs.201700463) and 5.2-5.5 eV elsewhere. Depends strongly on processing",
+    "C": "Hall carrier density of undoped films: 8e15 cm^-3, plasma ALD (ACS Appl. Electron. Mater. 8, 4604); 4e11 cm^-3 as sputtered. Simulation papers often assume 1e18 to 1e19. Rounded; vary this first",
+    "Nc": "2.5e20 cm^-3 in PMC10805918; the literature spans 2e18 to 2.5e20",
+    "Nv": "2.5e20 cm^-3 in PMC10805918; the literature spans 2e18 to 2.5e20",
+    "eps_r": "11.9 at 25 C above 1e5 Hz, single crystal: Rao and Smakula, J. Appl. Phys. 36, 2031 (1965)",
+    "mu_n": "12 cm^2/Vs, common SCAPS value (mdpi.com/2304-6740/12/4/123, arXiv 2606.12083); no measurement found",
+    "mu_p": "2.8 cm^2/Vs, common SCAPS value (same papers). Measured: below 1 (JVST A 43, 062404), 9.6-21.9 (doi S0042207X22007965), 29 (ACS Appl. Electron. Mater. 8, 4604)",
+    "k2": "set to 0: assumed non-radiative, and an empty k2 would take the emitter's",
+    "k3_n": "set to 0: no value found",
+    "k3_p": "set to 0: no value found",
+    "vth": "1e7 cm/s, usual SCAPS value (PMC10805918)",
+    "Nt": "Eos default, not from a measurement",
+    "Et": "Eos default, not from a measurement",
+    "s_n": "Eos default, not from a measurement",
+    "s_p": "Eos default, not from a measurement",
+    "zt": "Eos default, not from a measurement"
+  }
+}

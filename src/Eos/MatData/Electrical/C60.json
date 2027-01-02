@@ -1,0 +1,55 @@
+{
+  "schema": "eos-material/1",
+  "name": "C60",
+  "description": "Evaporated, undoped C60 electron-transport layer. PROVISIONAL: values taken from web-search summaries of the sources below; the papers themselves were not read. Check before using for results.",
+  "layer": {
+    "nk": "C60",
+    "Eg": 2.3,
+    "chi": 4.0,
+    "C": 0.0,
+    "Nc": 8e+19,
+    "Nv": 8e+19,
+    "eps_r": 4.2,
+    "mu_n": 0.01,
+    "mu_p": 0.0035,
+    "vth": 10000000.0,
+    "k2": 0.0,
+    "k3_n": 0.0,
+    "k3_p": 0.0,
+    "Nt": [
+      100000000000000.0
+    ],
+    "Et": [
+      0.0
+    ],
+    "s_n": [
+      5e-14
+    ],
+    "s_p": [
+      2e-14
+    ],
+    "zt": [
+      -1.0
+    ]
+  },
+  "sources": {
+    "nk": "library material C60 (C60_Sittinger.txt, 250-1200 nm)",
+    "Eg": "transport gap from UPS + inverse photoemission, 2.3-2.4 eV (doi 10.1038/srep35853); other studies 2.16-2.55 eV. SCAPS papers often use the smaller optical gap, 1.7-2.0 eV",
+    "chi": "inverse photoemission: 4.03 eV (phi.com LEIPS/UPS note), about 4.0-4.1 eV elsewhere; 4.0 eV in the OghmaNano C60 model. SCAPS papers use 3.9 to 4.5",
+    "C": "undoped. Some simulations use 1e17 to 1e18 cm^-3 (PMC9713884, Fluxim)",
+    "Nc": "8e19 cm^-3 in PMC9713884 and PMC12462662; OghmaNano uses 1e20",
+    "Nv": "assumed equal to Nc, as in the OghmaNano C60 model",
+    "eps_r": "4.2 in PMC9713884 and PMC12462662. Measured: 3.7 (C-V of a film on Si, Acta Phys. Sin. 45, 265); about 5 (C60/C70 pellet, doi 10.1007/BF00732372)",
+    "mu_n": "0.01 cm^2/Vs, typical of evaporated films: OghmaNano C60 model, PMC10745447. Transistors reach 0.08-0.56 (in-plane), single crystals 0.5 (time of flight)",
+    "mu_p": "3.5e-3 cm^2/Vs in PMC9713884",
+    "k2": "set to 0: assumed non-radiative, and an empty k2 would take the emitter's",
+    "k3_n": "set to 0: no value found",
+    "k3_p": "set to 0: no value found",
+    "vth": "1e7 cm/s, Eos default",
+    "Nt": "Eos default, not from a measurement",
+    "Et": "Eos default, not from a measurement",
+    "s_n": "Eos default, not from a measurement",
+    "s_p": "Eos default, not from a measurement",
+    "zt": "Eos default, not from a measurement"
+  }
+}
